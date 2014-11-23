@@ -6,7 +6,7 @@
 ## Installation
 ------------
 ### From binaries
-Download the APK from releases and copy it to the device.
+Download the APK from [releases](../releases) and copy it to the device.
 Use a File-Manger (eg. [ASTRO File Manager](https://play.google.com/store/apps/details?id=com.metago.astro), [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)) to install the APK.  
 Make sure you enabled _Unknown Sources_:
 `Settings -> Security -> Unknown Sources`
