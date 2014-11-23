@@ -16,4 +16,4 @@ You also can build the newest version directly from the source.
 The _workspace_ folder contains the eclipse projects. Just start the _DrachenMobile_-project.
 
 ## Usage
-[see Usage](../Usage)
+see [Usage](./Usage)
