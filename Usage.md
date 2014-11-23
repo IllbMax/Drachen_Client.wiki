@@ -1,11 +1,13 @@
 # Usage
 
 ## Installation
-[see Installation](../Installation)
+see [Installation](./Installation)
 
 ## Starting
 As you start the app you should select the server to connect with. This can be done by clicking on the config button at the actionbar:  
-The server is running currently at: `http://vsisappsrv-lehre.informatik.uni-hamburg.de:8080/drachen3/` (make sure you don't forget the last slash "_/_")
+The server is running currently at:  
+>`http://vsisappsrv-lehre.informatik.uni-hamburg.de:8080/drachen3/`  
+>(make sure you don't forget the last slash "_/_")
 
 Now you can _login_ or _register_.
 
