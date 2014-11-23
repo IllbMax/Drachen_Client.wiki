@@ -3,6 +3,10 @@
 ## Installation
 see [Installation](./Installation)
 
+## Tips for Testing
+You can use Fake GPS apps (eg. [Fake GPS](https://play.google.com/store/apps/details?id=com.lexa.fakegps)) to access quests at other locations.  
+If you use the emulator in eclipse you can use the DDMS to set the location.
+
 ## Starting
 As you start the app you should select the server to connect with. This can be done by clicking on the config button at the actionbar:  
 The server is running currently at:  
